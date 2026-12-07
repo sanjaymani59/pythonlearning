@@ -5,3 +5,4 @@ if number %2==0:
                 print ("odd number ")  
 print("hello")            
                 
+print ("hi")
